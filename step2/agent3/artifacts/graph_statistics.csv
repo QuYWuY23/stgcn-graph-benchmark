@@ -1,0 +1,4 @@
+graph,nodes,edges_undirected,density,isolates,degree_min,degree_mean,degree_max
+original,228,832,0.032150861735837394,3,0,7.298245614035087,15
+no_edges,228,0,0.0,228,0,0.0,0
+random_matched,228,832,0.032150861735837394,0,1,7.298245614035087,14

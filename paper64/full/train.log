@@ -1,0 +1,464 @@
+Training configs: Namespace(n_route=228, n_his=12, n_pred=9, batch_size=50, epoch=50, save=10, ks=3, kt=3, lr=0.001, opt='RMSProp', graph='default', inf_mode='merge')
+>> Loading dataset with Mean: 58.50, STD: 13.73
+Epoch  0, Step   0: [2940.221, 161.107]
+Epoch  0, Step  50: [247.821, 165.462]
+Epoch  0, Step 100: [357.263, 162.159]
+Epoch  0, Step 150: [405.876, 202.430]
+Epoch  0 Training Time 3.270s
+Time Step 3: MAPE  6.537%,  6.315%; MAE  2.749, 2.749; RMSE  4.741,  4.755.
+Time Step 6: MAPE  9.619%,  9.302%; MAE  3.959, 3.969; RMSE  7.071,  7.093.
+Time Step 9: MAPE 11.955%, 11.543%; MAE  4.906, 4.915; RMSE  8.723,  8.767.
+Epoch  0 Inference Time 1.567s
+Epoch  1, Step   0: [171.085, 172.720]
+Epoch  1, Step  50: [279.102, 162.203]
+Epoch  1, Step 100: [210.298, 162.585]
+Epoch  1, Step 150: [197.021, 188.202]
+Epoch  1 Training Time 1.545s
+Time Step 3: MAPE  6.537%,  6.315%; MAE  2.749, 2.749; RMSE  4.741,  4.755.
+Time Step 6: MAPE  9.619%,  9.302%; MAE  3.959, 3.969; RMSE  7.071,  7.093.
+Time Step 9: MAPE 11.955%, 11.543%; MAE  4.906, 4.915; RMSE  8.723,  8.767.
+Epoch  1 Inference Time 0.784s
+Epoch  2, Step   0: [153.275, 156.907]
+Epoch  2, Step  50: [283.348, 167.095]
+Epoch  2, Step 100: [165.215, 149.645]
+Epoch  2, Step 150: [207.237, 171.291]
+Epoch  2 Training Time 1.593s
+Time Step 3: MAPE  6.274%,  6.188%; MAE  2.679, 2.708; RMSE  4.587,  4.642.
+Time Step 6: MAPE  9.400%,  9.354%; MAE  3.959, 4.089; RMSE  7.062,  7.180.
+Time Step 9: MAPE 11.825%, 11.848%; MAE  4.906, 5.286; RMSE  8.723,  9.255.
+Epoch  2 Inference Time 1.536s
+Epoch  3, Step   0: [160.789, 161.273]
+Epoch  3, Step  50: [192.598, 197.901]
+Epoch  3, Step 100: [180.407, 170.883]
+Epoch  3, Step 150: [222.970, 178.240]
+Epoch  3 Training Time 1.591s
+Time Step 3: MAPE  6.042%,  5.998%; MAE  2.579, 2.624; RMSE  4.496,  4.561.
+Time Step 6: MAPE  8.888%,  8.756%; MAE  3.693, 3.754; RMSE  6.694,  6.768.
+Time Step 9: MAPE 11.067%, 10.818%; MAE  4.562, 4.623; RMSE  8.279,  8.379.
+Epoch  3 Inference Time 1.528s
+Epoch  4, Step   0: [147.110, 163.542]
+Epoch  4, Step  50: [140.603, 155.443]
+Epoch  4, Step 100: [164.041, 173.560]
+Epoch  4, Step 150: [202.269, 166.859]
+Epoch  4 Training Time 1.593s
+Time Step 3: MAPE  6.042%,  5.998%; MAE  2.579, 2.624; RMSE  4.496,  4.561.
+Time Step 6: MAPE  8.888%,  8.756%; MAE  3.693, 3.754; RMSE  6.694,  6.768.
+Time Step 9: MAPE 11.067%, 10.818%; MAE  4.562, 4.623; RMSE  8.279,  8.379.
+Epoch  4 Inference Time 0.723s
+Epoch  5, Step   0: [147.704, 174.008]
+Epoch  5, Step  50: [122.704, 144.296]
+Epoch  5, Step 100: [174.824, 184.593]
+Epoch  5, Step 150: [145.573, 169.135]
+Epoch  5 Training Time 1.582s
+Time Step 3: MAPE  5.767%,  5.689%; MAE  2.416, 2.460; RMSE  4.280,  4.329.
+Time Step 6: MAPE  8.486%,  8.299%; MAE  3.429, 3.502; RMSE  6.284,  6.348.
+Time Step 9: MAPE 10.573%, 10.270%; MAE  4.231, 4.318; RMSE  7.727,  7.834.
+Epoch  5 Inference Time 1.513s
+Epoch  6, Step   0: [132.192, 158.951]
+Epoch  6, Step  50: [132.115, 167.148]
+Epoch  6, Step 100: [137.289, 146.976]
+Epoch  6, Step 150: [155.602, 185.739]
+Epoch  6 Training Time 1.588s
+Time Step 3: MAPE  5.767%,  5.689%; MAE  2.416, 2.460; RMSE  4.280,  4.329.
+Time Step 6: MAPE  8.486%,  8.299%; MAE  3.429, 3.502; RMSE  6.284,  6.348.
+Time Step 9: MAPE 10.573%, 10.270%; MAE  4.231, 4.318; RMSE  7.727,  7.834.
+Epoch  6 Inference Time 0.758s
+Epoch  7, Step   0: [154.775, 182.965]
+Epoch  7, Step  50: [161.537, 171.382]
+Epoch  7, Step 100: [148.152, 185.610]
+Epoch  7, Step 150: [162.595, 176.003]
+Epoch  7 Training Time 1.585s
+Time Step 3: MAPE  5.767%,  5.689%; MAE  2.416, 2.460; RMSE  4.280,  4.329.
+Time Step 6: MAPE  8.486%,  8.299%; MAE  3.429, 3.502; RMSE  6.284,  6.348.
+Time Step 9: MAPE 10.573%, 10.270%; MAE  4.231, 4.318; RMSE  7.727,  7.834.
+Epoch  7 Inference Time 0.741s
+Epoch  8, Step   0: [161.977, 190.795]
+Epoch  8, Step  50: [143.391, 162.742]
+Epoch  8, Step 100: [164.666, 172.559]
+Epoch  8, Step 150: [148.036, 164.099]
+Epoch  8 Training Time 1.582s
+Time Step 3: MAPE  5.767%,  6.060%; MAE  2.416, 2.433; RMSE  4.280,  4.286.
+Time Step 6: MAPE  8.486%,  8.892%; MAE  3.381, 3.405; RMSE  6.260,  6.201.
+Time Step 9: MAPE 10.573%, 10.725%; MAE  4.018, 4.088; RMSE  7.389,  7.418.
+Epoch  8 Inference Time 1.486s
+Epoch  9, Step   0: [162.882, 179.226]
+Epoch  9, Step  50: [163.263, 192.115]
+Epoch  9, Step 100: [149.681, 177.864]
+Epoch  9, Step 150: [166.127, 193.452]
+Epoch  9 Training Time 1.590s
+Time Step 3: MAPE  5.620%,  5.488%; MAE  2.320, 2.336; RMSE  4.176,  4.193.
+Time Step 6: MAPE  8.270%,  7.974%; MAE  3.242, 3.282; RMSE  6.017,  6.035.
+Time Step 9: MAPE 10.278%,  9.843%; MAE  3.942, 4.020; RMSE  7.257,  7.328.
+Epoch  9 Inference Time 1.531s
+<< Saving model to ./output/models/STGCN-1830 ...
+Epoch 10, Step   0: [141.960, 182.059]
+Epoch 10, Step  50: [127.336, 157.700]
+Epoch 10, Step 100: [151.292, 194.129]
+Epoch 10, Step 150: [129.375, 148.126]
+Epoch 10 Training Time 1.587s
+Time Step 3: MAPE  5.502%,  5.395%; MAE  2.300, 2.325; RMSE  4.123,  4.156.
+Time Step 6: MAPE  7.970%,  7.794%; MAE  3.236, 3.302; RMSE  5.966,  6.043.
+Time Step 9: MAPE  9.895%,  9.666%; MAE  3.942, 4.112; RMSE  7.257,  7.460.
+Epoch 10 Inference Time 1.568s
+Epoch 11, Step   0: [112.848, 148.660]
+Epoch 11, Step  50: [121.006, 161.041]
+Epoch 11, Step 100: [127.023, 154.013]
+Epoch 11, Step 150: [133.071, 166.215]
+Epoch 11 Training Time 1.583s
+Time Step 3: MAPE  5.502%,  5.395%; MAE  2.300, 2.325; RMSE  4.123,  4.156.
+Time Step 6: MAPE  7.970%,  7.794%; MAE  3.236, 3.302; RMSE  5.966,  6.043.
+Time Step 9: MAPE  9.895%,  9.666%; MAE  3.942, 4.112; RMSE  7.257,  7.460.
+Epoch 11 Inference Time 0.774s
+Epoch 12, Step   0: [129.289, 172.116]
+Epoch 12, Step  50: [124.095, 161.468]
+Epoch 12, Step 100: [150.567, 194.275]
+Epoch 12, Step 150: [135.964, 159.757]
+Epoch 12 Training Time 1.587s
+Time Step 3: MAPE  5.502%,  5.395%; MAE  2.300, 2.325; RMSE  4.123,  4.156.
+Time Step 6: MAPE  7.970%,  7.794%; MAE  3.236, 3.302; RMSE  5.966,  6.043.
+Time Step 9: MAPE  9.895%,  9.666%; MAE  3.942, 4.112; RMSE  7.257,  7.460.
+Epoch 12 Inference Time 0.775s
+Epoch 13, Step   0: [135.923, 180.283]
+Epoch 13, Step  50: [129.977, 150.797]
+Epoch 13, Step 100: [116.256, 152.572]
+Epoch 13, Step 150: [146.047, 175.415]
+Epoch 13 Training Time 1.589s
+Time Step 3: MAPE  5.502%,  5.517%; MAE  2.300, 2.313; RMSE  4.123,  4.180.
+Time Step 6: MAPE  7.970%,  8.029%; MAE  3.193, 3.218; RMSE  5.966,  6.049.
+Time Step 9: MAPE  9.895%,  9.811%; MAE  3.838, 3.887; RMSE  7.257,  7.364.
+Epoch 13 Inference Time 1.565s
+Epoch 14, Step   0: [136.694, 183.865]
+Epoch 14, Step  50: [118.690, 148.009]
+Epoch 14, Step 100: [180.332, 227.072]
+Epoch 14, Step 150: [138.500, 176.424]
+Epoch 14 Training Time 1.588s
+Time Step 3: MAPE  5.502%,  5.517%; MAE  2.300, 2.313; RMSE  4.123,  4.180.
+Time Step 6: MAPE  7.970%,  8.029%; MAE  3.193, 3.218; RMSE  5.966,  6.049.
+Time Step 9: MAPE  9.895%,  9.811%; MAE  3.838, 3.887; RMSE  7.257,  7.364.
+Epoch 14 Inference Time 0.801s
+Epoch 15, Step   0: [137.754, 184.258]
+Epoch 15, Step  50: [124.050, 167.418]
+Epoch 15, Step 100: [120.994, 159.735]
+Epoch 15, Step 150: [132.751, 174.479]
+Epoch 15 Training Time 1.584s
+Time Step 3: MAPE  5.502%,  5.517%; MAE  2.300, 2.313; RMSE  4.123,  4.180.
+Time Step 6: MAPE  7.970%,  8.029%; MAE  3.193, 3.218; RMSE  5.966,  6.049.
+Time Step 9: MAPE  9.895%,  9.811%; MAE  3.838, 3.887; RMSE  7.257,  7.364.
+Epoch 15 Inference Time 0.769s
+Epoch 16, Step   0: [119.864, 162.270]
+Epoch 16, Step  50: [131.794, 178.606]
+Epoch 16, Step 100: [140.894, 177.598]
+Epoch 16, Step 150: [128.110, 172.953]
+Epoch 16 Training Time 1.586s
+Time Step 3: MAPE  5.502%,  5.517%; MAE  2.300, 2.313; RMSE  4.123,  4.180.
+Time Step 6: MAPE  7.970%,  8.029%; MAE  3.193, 3.218; RMSE  5.966,  6.049.
+Time Step 9: MAPE  9.895%,  9.811%; MAE  3.838, 3.887; RMSE  7.257,  7.364.
+Epoch 16 Inference Time 0.779s
+Epoch 17, Step   0: [130.610, 178.161]
+Epoch 17, Step  50: [116.104, 152.863]
+Epoch 17, Step 100: [123.912, 164.620]
+Epoch 17, Step 150: [127.575, 169.845]
+Epoch 17 Training Time 1.591s
+Time Step 3: MAPE  5.321%,  5.296%; MAE  2.283, 2.322; RMSE  4.106,  4.166.
+Time Step 6: MAPE  7.756%,  7.752%; MAE  3.193, 3.378; RMSE  5.966,  6.183.
+Time Step 9: MAPE  9.723%,  9.795%; MAE  3.838, 4.333; RMSE  7.257,  7.822.
+Epoch 17 Inference Time 1.554s
+Epoch 18, Step   0: [117.470, 151.413]
+Epoch 18, Step  50: [133.728, 177.144]
+Epoch 18, Step 100: [119.854, 163.340]
+Epoch 18, Step 150: [126.750, 157.704]
+Epoch 18 Training Time 1.580s
+Time Step 3: MAPE  5.321%,  5.296%; MAE  2.283, 2.322; RMSE  4.106,  4.166.
+Time Step 6: MAPE  7.756%,  7.752%; MAE  3.193, 3.378; RMSE  5.966,  6.183.
+Time Step 9: MAPE  9.723%,  9.795%; MAE  3.838, 4.333; RMSE  7.257,  7.822.
+Epoch 18 Inference Time 0.748s
+Epoch 19, Step   0: [139.242, 188.642]
+Epoch 19, Step  50: [131.974, 171.131]
+Epoch 19, Step 100: [114.921, 161.528]
+Epoch 19, Step 150: [121.406, 153.635]
+Epoch 19 Training Time 1.583s
+Time Step 3: MAPE  5.321%,  5.378%; MAE  2.283, 2.328; RMSE  4.106,  4.181.
+Time Step 6: MAPE  7.756%,  7.717%; MAE  3.193, 3.247; RMSE  5.966,  6.045.
+Time Step 9: MAPE  9.701%,  9.464%; MAE  3.838, 3.961; RMSE  7.257,  7.405.
+Epoch 19 Inference Time 1.477s
+<< Saving model to ./output/models/STGCN-3660 ...
+Epoch 20, Step   0: [122.463, 164.618]
+Epoch 20, Step  50: [119.861, 165.844]
+Epoch 20, Step 100: [128.397, 170.330]
+Epoch 20, Step 150: [137.990, 181.163]
+Epoch 20 Training Time 1.562s
+Time Step 3: MAPE  5.321%,  5.312%; MAE  2.229, 2.256; RMSE  4.060,  4.092.
+Time Step 6: MAPE  7.743%,  7.583%; MAE  3.075, 3.123; RMSE  5.817,  5.856.
+Time Step 9: MAPE  9.482%,  9.258%; MAE  3.717, 3.805; RMSE  7.043,  7.152.
+Epoch 20 Inference Time 1.483s
+Epoch 21, Step   0: [141.023, 194.689]
+Epoch 21, Step  50: [116.345, 158.354]
+Epoch 21, Step 100: [142.824, 184.737]
+Epoch 21, Step 150: [111.713, 152.309]
+Epoch 21 Training Time 1.551s
+Time Step 3: MAPE  5.287%,  5.248%; MAE  2.229, 2.277; RMSE  4.060,  4.116.
+Time Step 6: MAPE  7.618%,  7.542%; MAE  3.075, 3.240; RMSE  5.817,  6.008.
+Time Step 9: MAPE  9.427%,  9.360%; MAE  3.717, 4.073; RMSE  7.043,  7.511.
+Epoch 21 Inference Time 1.453s
+Epoch 22, Step   0: [129.646, 186.899]
+Epoch 22, Step  50: [133.689, 173.814]
+Epoch 22, Step 100: [117.522, 161.448]
+Epoch 22, Step 150: [129.165, 170.804]
+Epoch 22 Training Time 1.483s
+Time Step 3: MAPE  5.287%,  5.248%; MAE  2.229, 2.277; RMSE  4.060,  4.116.
+Time Step 6: MAPE  7.618%,  7.542%; MAE  3.075, 3.240; RMSE  5.817,  6.008.
+Time Step 9: MAPE  9.427%,  9.360%; MAE  3.717, 4.073; RMSE  7.043,  7.511.
+Epoch 22 Inference Time 0.754s
+Epoch 23, Step   0: [118.369, 159.387]
+Epoch 23, Step  50: [134.412, 176.327]
+Epoch 23, Step 100: [138.475, 181.806]
+Epoch 23, Step 150: [116.328, 152.823]
+Epoch 23 Training Time 1.589s
+Time Step 3: MAPE  5.287%,  5.248%; MAE  2.229, 2.277; RMSE  4.060,  4.116.
+Time Step 6: MAPE  7.618%,  7.542%; MAE  3.075, 3.240; RMSE  5.817,  6.008.
+Time Step 9: MAPE  9.427%,  9.360%; MAE  3.717, 4.073; RMSE  7.043,  7.511.
+Epoch 23 Inference Time 0.782s
+Epoch 24, Step   0: [133.922, 177.445]
+Epoch 24, Step  50: [116.535, 160.841]
+Epoch 24, Step 100: [119.740, 166.159]
+Epoch 24, Step 150: [140.908, 199.796]
+Epoch 24 Training Time 1.588s
+Time Step 3: MAPE  5.287%,  5.248%; MAE  2.229, 2.277; RMSE  4.060,  4.116.
+Time Step 6: MAPE  7.618%,  7.542%; MAE  3.075, 3.240; RMSE  5.817,  6.008.
+Time Step 9: MAPE  9.427%,  9.360%; MAE  3.717, 4.073; RMSE  7.043,  7.511.
+Epoch 24 Inference Time 0.776s
+Epoch 25, Step   0: [109.737, 149.822]
+Epoch 25, Step  50: [116.357, 162.632]
+Epoch 25, Step 100: [112.940, 163.719]
+Epoch 25, Step 150: [144.775, 198.339]
+Epoch 25 Training Time 1.590s
+Time Step 3: MAPE  5.287%,  5.248%; MAE  2.229, 2.277; RMSE  4.060,  4.116.
+Time Step 6: MAPE  7.618%,  7.542%; MAE  3.075, 3.240; RMSE  5.817,  6.008.
+Time Step 9: MAPE  9.427%,  9.360%; MAE  3.717, 4.073; RMSE  7.043,  7.511.
+Epoch 25 Inference Time 0.782s
+Epoch 26, Step   0: [126.397, 173.070]
+Epoch 26, Step  50: [128.846, 169.803]
+Epoch 26, Step 100: [120.403, 174.265]
+Epoch 26, Step 150: [128.783, 175.797]
+Epoch 26 Training Time 1.584s
+Time Step 3: MAPE  5.287%,  5.248%; MAE  2.229, 2.277; RMSE  4.060,  4.116.
+Time Step 6: MAPE  7.618%,  7.542%; MAE  3.075, 3.240; RMSE  5.817,  6.008.
+Time Step 9: MAPE  9.427%,  9.360%; MAE  3.717, 4.073; RMSE  7.043,  7.511.
+Epoch 26 Inference Time 0.731s
+Epoch 27, Step   0: [123.184, 182.613]
+Epoch 27, Step  50: [144.681, 194.783]
+Epoch 27, Step 100: [107.448, 141.394]
+Epoch 27, Step 150: [116.540, 158.124]
+Epoch 27 Training Time 1.563s
+Time Step 3: MAPE  5.287%,  5.329%; MAE  2.223, 2.253; RMSE  4.040,  4.071.
+Time Step 6: MAPE  7.618%,  7.623%; MAE  3.063, 3.115; RMSE  5.772,  5.800.
+Time Step 9: MAPE  9.427%,  9.252%; MAE  3.689, 3.784; RMSE  6.949,  7.041.
+Epoch 27 Inference Time 1.550s
+Epoch 28, Step   0: [111.555, 159.743]
+Epoch 28, Step  50: [100.594, 135.758]
+Epoch 28, Step 100: [131.534, 183.193]
+Epoch 28, Step 150: [130.056, 180.741]
+Epoch 28 Training Time 1.575s
+Time Step 3: MAPE  5.285%,  5.240%; MAE  2.223, 2.277; RMSE  4.040,  4.093.
+Time Step 6: MAPE  7.608%,  7.512%; MAE  3.063, 3.219; RMSE  5.772,  5.934.
+Time Step 9: MAPE  9.408%,  9.328%; MAE  3.689, 4.044; RMSE  6.949,  7.389.
+Epoch 28 Inference Time 1.549s
+Epoch 29, Step   0: [127.814, 179.649]
+Epoch 29, Step  50: [131.367, 175.878]
+Epoch 29, Step 100: [120.640, 174.026]
+Epoch 29, Step 150: [118.417, 161.769]
+Epoch 29 Training Time 1.576s
+Time Step 3: MAPE  5.254%,  5.202%; MAE  2.216, 2.241; RMSE  4.040,  4.089.
+Time Step 6: MAPE  7.560%,  7.410%; MAE  3.063, 3.112; RMSE  5.772,  5.886.
+Time Step 9: MAPE  9.273%,  9.062%; MAE  3.689, 3.814; RMSE  6.949,  7.237.
+Epoch 29 Inference Time 1.552s
+<< Saving model to ./output/models/STGCN-5490 ...
+Epoch 30, Step   0: [115.381, 151.048]
+Epoch 30, Step  50: [130.131, 178.157]
+Epoch 30, Step 100: [125.164, 174.332]
+Epoch 30, Step 150: [124.031, 171.860]
+Epoch 30 Training Time 1.578s
+Time Step 3: MAPE  5.253%,  5.216%; MAE  2.216, 2.252; RMSE  4.037,  4.076.
+Time Step 6: MAPE  7.550%,  7.466%; MAE  3.063, 3.154; RMSE  5.772,  5.875.
+Time Step 9: MAPE  9.266%,  9.190%; MAE  3.689, 3.913; RMSE  6.949,  7.257.
+Epoch 30 Inference Time 1.600s
+Epoch 31, Step   0: [125.603, 166.007]
+Epoch 31, Step  50: [132.236, 193.283]
+Epoch 31, Step 100: [123.729, 186.793]
+Epoch 31, Step 150: [135.354, 189.021]
+Epoch 31 Training Time 1.550s
+Time Step 3: MAPE  5.253%,  5.283%; MAE  2.216, 2.261; RMSE  4.037,  4.084.
+Time Step 6: MAPE  7.550%,  7.558%; MAE  3.063, 3.126; RMSE  5.772,  5.822.
+Time Step 9: MAPE  9.266%,  9.185%; MAE  3.688, 3.777; RMSE  6.949,  7.054.
+Epoch 31 Inference Time 1.539s
+Epoch 32, Step   0: [111.315, 163.618]
+Epoch 32, Step  50: [117.353, 161.325]
+Epoch 32, Step 100: [129.682, 188.619]
+Epoch 32, Step 150: [129.711, 177.158]
+Epoch 32 Training Time 1.523s
+Time Step 3: MAPE  5.250%,  5.211%; MAE  2.211, 2.241; RMSE  4.028,  4.064.
+Time Step 6: MAPE  7.506%,  7.380%; MAE  3.046, 3.094; RMSE  5.772,  5.794.
+Time Step 9: MAPE  9.181%,  8.988%; MAE  3.688, 3.768; RMSE  6.949,  7.075.
+Epoch 32 Inference Time 1.498s
+Epoch 33, Step   0: [128.422, 181.279]
+Epoch 33, Step  50: [135.930, 187.776]
+Epoch 33, Step 100: [124.335, 176.920]
+Epoch 33, Step 150: [122.666, 184.417]
+Epoch 33 Training Time 1.537s
+Time Step 3: MAPE  5.250%,  5.211%; MAE  2.211, 2.241; RMSE  4.028,  4.064.
+Time Step 6: MAPE  7.506%,  7.380%; MAE  3.046, 3.094; RMSE  5.772,  5.794.
+Time Step 9: MAPE  9.181%,  8.988%; MAE  3.688, 3.768; RMSE  6.949,  7.075.
+Epoch 33 Inference Time 0.742s
+Epoch 34, Step   0: [117.909, 157.182]
+Epoch 34, Step  50: [127.891, 168.908]
+Epoch 34, Step 100: [116.584, 168.191]
+Epoch 34, Step 150: [121.911, 161.327]
+Epoch 34 Training Time 1.552s
+Time Step 3: MAPE  5.250%,  5.211%; MAE  2.211, 2.241; RMSE  4.028,  4.064.
+Time Step 6: MAPE  7.506%,  7.380%; MAE  3.046, 3.094; RMSE  5.772,  5.794.
+Time Step 9: MAPE  9.181%,  8.988%; MAE  3.688, 3.768; RMSE  6.949,  7.075.
+Epoch 34 Inference Time 0.759s
+Epoch 35, Step   0: [144.663, 198.129]
+Epoch 35, Step  50: [132.836, 191.393]
+Epoch 35, Step 100: [132.168, 176.731]
+Epoch 35, Step 150: [127.302, 175.360]
+Epoch 35 Training Time 1.574s
+Time Step 3: MAPE  5.250%,  5.211%; MAE  2.211, 2.241; RMSE  4.028,  4.064.
+Time Step 6: MAPE  7.506%,  7.380%; MAE  3.046, 3.094; RMSE  5.772,  5.794.
+Time Step 9: MAPE  9.181%,  8.988%; MAE  3.688, 3.768; RMSE  6.949,  7.075.
+Epoch 35 Inference Time 0.797s
+Epoch 36, Step   0: [125.431, 177.865]
+Epoch 36, Step  50: [120.732, 163.840]
+Epoch 36, Step 100: [122.686, 167.454]
+Epoch 36, Step 150: [114.904, 160.824]
+Epoch 36 Training Time 1.574s
+Time Step 3: MAPE  5.250%,  5.210%; MAE  2.211, 2.235; RMSE  4.006,  4.041.
+Time Step 6: MAPE  7.506%,  7.374%; MAE  3.046, 3.094; RMSE  5.730,  5.753.
+Time Step 9: MAPE  9.181%,  9.020%; MAE  3.688, 3.814; RMSE  6.949,  7.053.
+Epoch 36 Inference Time 1.523s
+Epoch 37, Step   0: [132.620, 186.508]
+Epoch 37, Step  50: [121.119, 169.398]
+Epoch 37, Step 100: [116.968, 163.852]
+Epoch 37, Step 150: [118.265, 165.364]
+Epoch 37 Training Time 1.563s
+Time Step 3: MAPE  5.250%,  5.213%; MAE  2.211, 2.234; RMSE  4.006,  4.048.
+Time Step 6: MAPE  7.506%,  7.403%; MAE  3.046, 3.085; RMSE  5.730,  5.759.
+Time Step 9: MAPE  9.181%,  9.024%; MAE  3.688, 3.771; RMSE  6.937,  7.017.
+Epoch 37 Inference Time 1.519s
+Epoch 38, Step   0: [133.504, 191.360]
+Epoch 38, Step  50: [124.042, 180.940]
+Epoch 38, Step 100: [106.955, 147.687]
+Epoch 38, Step 150: [132.332, 181.071]
+Epoch 38 Training Time 1.560s
+Time Step 3: MAPE  5.250%,  5.229%; MAE  2.209, 2.236; RMSE  4.006,  4.049.
+Time Step 6: MAPE  7.506%,  7.407%; MAE  3.040, 3.091; RMSE  5.729,  5.756.
+Time Step 9: MAPE  9.181%,  9.025%; MAE  3.688, 3.789; RMSE  6.937,  7.028.
+Epoch 38 Inference Time 1.444s
+Epoch 39, Step   0: [104.607, 146.566]
+Epoch 39, Step  50: [111.622, 151.498]
+Epoch 39, Step 100: [138.905, 200.249]
+Epoch 39, Step 150: [102.459, 145.277]
+Epoch 39 Training Time 1.536s
+Time Step 3: MAPE  5.250%,  5.214%; MAE  2.208, 2.232; RMSE  4.006,  4.043.
+Time Step 6: MAPE  7.506%,  7.407%; MAE  3.032, 3.075; RMSE  5.714,  5.735.
+Time Step 9: MAPE  9.181%,  9.045%; MAE  3.665, 3.748; RMSE  6.895,  6.966.
+Epoch 39 Inference Time 1.585s
+<< Saving model to ./output/models/STGCN-7320 ...
+Epoch 40, Step   0: [138.947, 200.891]
+Epoch 40, Step  50: [143.599, 194.949]
+Epoch 40, Step 100: [105.615, 156.574]
+Epoch 40, Step 150: [138.008, 194.703]
+Epoch 40 Training Time 1.575s
+Time Step 3: MAPE  5.201%,  5.162%; MAE  2.208, 2.236; RMSE  4.006,  4.062.
+Time Step 6: MAPE  7.446%,  7.343%; MAE  3.032, 3.122; RMSE  5.714,  5.845.
+Time Step 9: MAPE  9.162%,  9.017%; MAE  3.665, 3.864; RMSE  6.895,  7.204.
+Epoch 40 Inference Time 1.543s
+Epoch 41, Step   0: [133.950, 182.629]
+Epoch 41, Step  50: [129.939, 184.771]
+Epoch 41, Step 100: [135.132, 194.130]
+Epoch 41, Step 150: [121.662, 174.281]
+Epoch 41 Training Time 1.567s
+Time Step 3: MAPE  5.201%,  5.214%; MAE  2.203, 2.230; RMSE  4.006,  4.044.
+Time Step 6: MAPE  7.446%,  7.394%; MAE  3.021, 3.069; RMSE  5.714,  5.742.
+Time Step 9: MAPE  9.162%,  9.000%; MAE  3.655, 3.736; RMSE  6.895,  6.988.
+Epoch 41 Inference Time 1.549s
+Epoch 42, Step   0: [125.262, 184.525]
+Epoch 42, Step  50: [134.534, 193.398]
+Epoch 42, Step 100: [113.774, 161.410]
+Epoch 42, Step 150: [123.486, 175.016]
+Epoch 42 Training Time 1.527s
+Time Step 3: MAPE  5.201%,  5.223%; MAE  2.203, 2.239; RMSE  4.006,  4.062.
+Time Step 6: MAPE  7.446%,  7.441%; MAE  3.021, 3.085; RMSE  5.714,  5.785.
+Time Step 9: MAPE  9.162%,  9.056%; MAE  3.654, 3.732; RMSE  6.895,  7.032.
+Epoch 42 Inference Time 1.536s
+Epoch 43, Step   0: [109.650, 169.611]
+Epoch 43, Step  50: [130.793, 190.905]
+Epoch 43, Step 100: [120.260, 174.017]
+Epoch 43, Step 150: [108.359, 153.175]
+Epoch 43 Training Time 1.540s
+Time Step 3: MAPE  5.201%,  5.219%; MAE  2.203, 2.231; RMSE  4.006,  4.048.
+Time Step 6: MAPE  7.446%,  7.414%; MAE  3.021, 3.068; RMSE  5.714,  5.752.
+Time Step 9: MAPE  9.144%,  8.978%; MAE  3.647, 3.721; RMSE  6.890,  6.966.
+Epoch 43 Inference Time 1.562s
+Epoch 44, Step   0: [109.115, 163.024]
+Epoch 44, Step  50: [132.943, 190.075]
+Epoch 44, Step 100: [113.233, 162.706]
+Epoch 44, Step 150: [118.174, 156.642]
+Epoch 44 Training Time 1.566s
+Time Step 3: MAPE  5.201%,  5.230%; MAE  2.201, 2.227; RMSE  4.006,  4.042.
+Time Step 6: MAPE  7.446%,  7.434%; MAE  3.012, 3.059; RMSE  5.702,  5.729.
+Time Step 9: MAPE  9.144%,  9.029%; MAE  3.628, 3.711; RMSE  6.865,  6.938.
+Epoch 44 Inference Time 1.582s
+Epoch 45, Step   0: [120.049, 178.929]
+Epoch 45, Step  50: [114.689, 157.862]
+Epoch 45, Step 100: [104.059, 150.205]
+Epoch 45, Step 150: [135.522, 183.423]
+Epoch 45 Training Time 1.571s
+Time Step 3: MAPE  5.201%,  5.206%; MAE  2.201, 2.229; RMSE  4.006,  4.041.
+Time Step 6: MAPE  7.446%,  7.377%; MAE  3.012, 3.075; RMSE  5.702,  5.742.
+Time Step 9: MAPE  9.133%,  8.978%; MAE  3.628, 3.756; RMSE  6.865,  6.998.
+Epoch 45 Inference Time 1.557s
+Epoch 46, Step   0: [119.676, 167.319]
+Epoch 46, Step  50: [144.049, 195.540]
+Epoch 46, Step 100: [131.291, 180.400]
+Epoch 46, Step 150: [128.147, 185.960]
+Epoch 46 Training Time 1.573s
+Time Step 3: MAPE  5.201%,  5.206%; MAE  2.201, 2.229; RMSE  4.006,  4.041.
+Time Step 6: MAPE  7.446%,  7.377%; MAE  3.012, 3.075; RMSE  5.702,  5.742.
+Time Step 9: MAPE  9.133%,  8.978%; MAE  3.628, 3.756; RMSE  6.865,  6.998.
+Epoch 46 Inference Time 0.780s
+Epoch 47, Step   0: [126.228, 173.663]
+Epoch 47, Step  50: [125.928, 182.303]
+Epoch 47, Step 100: [133.380, 185.899]
+Epoch 47, Step 150: [133.140, 201.318]
+Epoch 47 Training Time 1.576s
+Time Step 3: MAPE  5.201%,  5.206%; MAE  2.201, 2.229; RMSE  4.006,  4.041.
+Time Step 6: MAPE  7.446%,  7.377%; MAE  3.012, 3.075; RMSE  5.702,  5.742.
+Time Step 9: MAPE  9.133%,  8.978%; MAE  3.628, 3.756; RMSE  6.865,  6.998.
+Epoch 47 Inference Time 0.776s
+Epoch 48, Step   0: [111.759, 164.909]
+Epoch 48, Step  50: [123.432, 182.316]
+Epoch 48, Step 100: [122.739, 172.048]
+Epoch 48, Step 150: [133.032, 184.499]
+Epoch 48 Training Time 1.573s
+Time Step 3: MAPE  5.201%,  5.206%; MAE  2.201, 2.229; RMSE  4.006,  4.041.
+Time Step 6: MAPE  7.446%,  7.377%; MAE  3.012, 3.075; RMSE  5.702,  5.742.
+Time Step 9: MAPE  9.133%,  8.978%; MAE  3.628, 3.756; RMSE  6.865,  6.998.
+Epoch 48 Inference Time 0.748s
+Epoch 49, Step   0: [118.012, 175.656]
+Epoch 49, Step  50: [139.650, 199.204]
+Epoch 49, Step 100: [131.498, 190.318]
+Epoch 49, Step 150: [109.607, 164.671]
+Epoch 49 Training Time 1.557s
+Time Step 3: MAPE  5.201%,  5.206%; MAE  2.201, 2.229; RMSE  4.006,  4.041.
+Time Step 6: MAPE  7.446%,  7.377%; MAE  3.012, 3.075; RMSE  5.702,  5.742.
+Time Step 9: MAPE  9.133%,  8.978%; MAE  3.628, 3.756; RMSE  6.865,  6.998.
+Epoch 49 Inference Time 0.782s
+<< Saving model to ./output/models/STGCN-9150 ...
+Training model finished!
+>> Loading saved model from ./output/models/STGCN-9150 ...
+Time Step 3: MAPE  5.210%; MAE  2.228; RMSE  4.051.
+Time Step 6: MAPE  7.393%; MAE  3.072; RMSE  5.773.
+Time Step 9: MAPE  8.999%; MAE  3.749; RMSE  7.049.
+Model Test Time 1.495s
+Testing model finished!

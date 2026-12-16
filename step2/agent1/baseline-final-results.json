@@ -1,0 +1,253 @@
+{
+  "status": "evaluation_audited_training_completion_not_certified",
+  "checked_at_utc": "2026-11-25T07:21:07.603697+00:00",
+  "commit": "4ab75ab69af354d6a0ab86aefa082d389b187127",
+  "numpy": "1.18.5",
+  "tensorflow": "1.15.0",
+  "fixtures": {
+    "passed": true,
+    "independent_metric_fixture": [
+      [
+        0.021403049818997145,
+        1.0999999999999985,
+        1.0999999999999985
+      ],
+      [
+        0.06330262703984918,
+        3.3,
+        3.3
+      ],
+      [
+        0.14565000989808471,
+        7.7,
+        7.699999999999999
+      ]
+    ],
+    "zero_truth_mape_fraction": 100000.0,
+    "negative_denominator_preserved": true,
+    "nan_not_masked": true,
+    "rollout_steps": [
+      3,
+      6,
+      9
+    ],
+    "target_indices": [
+      14,
+      17,
+      20
+    ],
+    "future_truth_ignored_in_rollout": true,
+    "source_sequence_unchanged": true,
+    "dynamic_tail_preserved": true,
+    "list_and_tensor_outputs_equal": true,
+    "validation_minima_can_mix_epochs": true,
+    "test_not_consulted_without_validation_improvement": true
+  },
+  "verified_inputs": [
+    {
+      "path": "upstream/STGCN_IJCAI-18/data_loader/__init__.py",
+      "sha256": "b2b62102aad69bf3503fd36aee2e465d90fe70d2217654b12485d872c87c58cc"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/data_loader/data_utils.py",
+      "sha256": "020c8899ee186c06474b34ca4b8cc291a68eb8edf2b933e2e1c3c789d86c5ce7"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/main.py",
+      "sha256": "da920014a7c67717fbb4b3428ac185f9400a65aeaa602fdd9c62f64d6740b613"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/models/__init__.py",
+      "sha256": "f58c1ad8155c66c22b15ae2c7d1b4e27adf3745ea2f0e045641ebcb5e9e5ebc5"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/models/base_model.py",
+      "sha256": "252bdbaabf6d7cf5b2c2a544a789e02afaafb64ac7444b0763ebbb339445c5b2"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/models/layers.py",
+      "sha256": "d718984032b4b120853885345fbd0a0942b56764f46c4c0d60069b2bbeca761a"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/models/tester.py",
+      "sha256": "384d698ac4b40526269cee1d5d40a93ce6101922f2f8c323e735ee48a4b16c92"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/models/trainer.py",
+      "sha256": "01406e41e4aac6dc3d82018826f223bf56d4922a5ed1ca17c98c18b92427fe4e"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/utils/__init__.py",
+      "sha256": "b2b62102aad69bf3503fd36aee2e465d90fe70d2217654b12485d872c87c58cc"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/utils/math_graph.py",
+      "sha256": "71d5fdfefd38e3c7d035220cb8a0cd66f18117e490aa1728e767a33a6f313620"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/utils/math_utils.py",
+      "sha256": "94f806c6dd0b2e07fba4ed5b63591d4b7152e22523b9d6bf67ac864a46788bbf"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/dataset/PeMSD7_Full.zip",
+      "sha256": "79e03f4b3054ceb19b6c6488b78b2bc8884e4bfaabd9d7266ad5933332fb1580"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/dataset/PeMSD7_M_Station_Info_228.csv",
+      "sha256": "fae2a731ead24e5c4799141d5749a183147b10593f26b339ce959e44c71782be"
+    },
+    {
+      "path": "data/PeMSD7-M/PeMSD7_V_228.csv",
+      "sha256": "9731c9874a05b5ca88f482062760efb0cbf38816721969a072907fe381d6adb7"
+    },
+    {
+      "path": "data/PeMSD7-M/PeMSD7_W_228.csv",
+      "sha256": "c558c602b7937fb3ecb3835938fe8f61a34efa4c51e0ae3f61ed93ecc680060e"
+    }
+  ],
+  "normalization": {
+    "mean": 58.49978077510138,
+    "std": 13.728615941912182
+  },
+  "data": {
+    "split_days": [
+      34,
+      5,
+      5
+    ],
+    "full_window_counts": [
+      9112,
+      1340,
+      1340
+    ],
+    "raw_min": 3.0,
+    "raw_max": 82.59999999999998,
+    "test_windows_evaluated": 1340,
+    "batch_size": 1340,
+    "units": "original CSV speed units; physical unit not independently confirmed"
+  },
+  "checkpoint": "step2/agent2/baseline-seed2026/output/models/STGCN-9150",
+  "checkpoint_kind": "explicit_checkpoint_training_log_review_required",
+  "parameters": 333604,
+  "actual_model_future_target_mutation_max_abs_diff": 0.0,
+  "independent_metrics_max_abs_diff": 3.3844954883122114e-07,
+  "metric_tolerance": {
+    "atol": 2e-05,
+    "rtol": 1e-06,
+    "reason": "original inverse transform of predictions uses float32; independent calculation uses float64"
+  },
+  "metrics": [
+    {
+      "horizon_minutes": 15,
+      "MAPE_fraction": 0.052285990510979825,
+      "MAPE_percent": 5.228599051097983,
+      "MAE": 2.2506100211901394,
+      "RMSE": 4.0713937251104175
+    },
+    {
+      "horizon_minutes": 30,
+      "MAPE_fraction": 0.07390922278124673,
+      "MAPE_percent": 7.390922278124673,
+      "MAE": 3.106452657931075,
+      "RMSE": 5.8108649309622615
+    },
+    {
+      "horizon_minutes": 45,
+      "MAPE_fraction": 0.08925503148684631,
+      "MAPE_percent": 8.925503148684632,
+      "MAE": 3.7554259019748297,
+      "RMSE": 7.041266894087247
+    }
+  ],
+  "checkpoint_files": [
+    {
+      "path": "step2/agent2/baseline-seed2026/output/models/STGCN-9150.data-00000-of-00001",
+      "sha256": "dd2e6b1b186f14cddefd2e7645fa04ab575a96bdcda3c3a143cb1aee185e8f9f"
+    },
+    {
+      "path": "step2/agent2/baseline-seed2026/output/models/STGCN-9150.index",
+      "sha256": "2d9069af83f7d5dc961de2db44c05ff8d92b0dbf70e2dc12a26243e8ce8cc9ea"
+    },
+    {
+      "path": "step2/agent2/baseline-seed2026/output/models/STGCN-9150.meta",
+      "sha256": "123d9f49defeeab65b974635a88a6ee18b4e6990869f9034014e9be96265faba"
+    }
+  ],
+  "agent2_step2_files_at_check": [
+    "step2/agent2/baseline-seed2026/completion-initial-attempt.json",
+    "step2/agent2/baseline-seed2026/completion.json",
+    "step2/agent2/baseline-seed2026/epochs.jsonl",
+    "step2/agent2/baseline-seed2026/equivalence-input.npz",
+    "step2/agent2/baseline-seed2026/execution-driver.py",
+    "step2/agent2/baseline-seed2026/manifest.json",
+    "step2/agent2/baseline-seed2026/original-graph.npz",
+    "step2/agent2/baseline-seed2026/output/models/checkpoint",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-1830.data-00000-of-00001",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-1830.index",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-1830.meta",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-3660.data-00000-of-00001",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-3660.index",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-3660.meta",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-5490.data-00000-of-00001",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-5490.index",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-5490.meta",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-7320.data-00000-of-00001",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-7320.index",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-7320.meta",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-9150.data-00000-of-00001",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-9150.index",
+    "step2/agent2/baseline-seed2026/output/models/STGCN-9150.meta",
+    "step2/agent2/baseline-seed2026/output/tensorboard/train/events.out.tfevents.1795535937.LAPTOP-E29KHV1Q",
+    "step2/agent2/baseline-seed2026/progress.json",
+    "step2/agent2/baseline-seed2026/reference-config.json",
+    "step2/agent2/baseline-seed2026/requirements-lock.txt",
+    "step2/agent2/baseline-seed2026/result.json",
+    "step2/agent2/baseline-seed2026/saves.jsonl",
+    "step2/agent2/baseline-seed2026/source/data_loader/__init__.py",
+    "step2/agent2/baseline-seed2026/source/data_loader/__pycache__/__init__.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/data_loader/__pycache__/data_utils.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/data_loader/data_utils.py",
+    "step2/agent2/baseline-seed2026/source/LICENSE",
+    "step2/agent2/baseline-seed2026/source/main.py",
+    "step2/agent2/baseline-seed2026/source/models/__init__.py",
+    "step2/agent2/baseline-seed2026/source/models/__pycache__/__init__.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/models/__pycache__/base_model.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/models/__pycache__/layers.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/models/__pycache__/tester.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/models/__pycache__/trainer.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/models/base_model.py",
+    "step2/agent2/baseline-seed2026/source/models/layers.py",
+    "step2/agent2/baseline-seed2026/source/models/tester.py",
+    "step2/agent2/baseline-seed2026/source/models/trainer.py",
+    "step2/agent2/baseline-seed2026/source/README.md",
+    "step2/agent2/baseline-seed2026/source/requirements.txt",
+    "step2/agent2/baseline-seed2026/source/utils/__init__.py",
+    "step2/agent2/baseline-seed2026/source/utils/__pycache__/__init__.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/utils/__pycache__/math_graph.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/utils/__pycache__/math_utils.cpython-37.pyc",
+    "step2/agent2/baseline-seed2026/source/utils/math_graph.py",
+    "step2/agent2/baseline-seed2026/source/utils/math_utils.py",
+    "step2/agent2/baseline-seed2026/source-manifest.json",
+    "step2/agent2/baseline-seed2026/test-predictions.npz",
+    "step2/agent2/baseline-seed2026/val-predictions.npz",
+    "step2/agent2/baseline-seed2026/variable-hashes.json",
+    "step2/agent2/baseline-seed2026/verification.json",
+    "step2/agent2/baseline-seed2026/workflow-check.log",
+    "step2/agent2/baseline-seed2026.log",
+    "step2/agent2/baseline-seed2026.stderr.log",
+    "step2/agent2/commands.md",
+    "step2/agent2/evidence-hashes.json",
+    "step2/agent2/finalize_baseline.py",
+    "step2/agent2/finish_when_exited.py",
+    "step2/agent2/handoff.md",
+    "step2/agent2/metrics.csv",
+    "step2/agent2/report.md",
+    "step2/agent2/run-baseline.ps1",
+    "step2/agent2/run_baseline.py"
+  ],
+  "limitations": [
+    "Inference does not certify full training or checkpoint selection.",
+    "Smoke values must not be used in the paper comparison.",
+    "Physical units and published masking/selection details remain unconfirmed."
+  ]
+}

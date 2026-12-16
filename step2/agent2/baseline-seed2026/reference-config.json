@@ -1,0 +1,49 @@
+{
+  "status": "repository baseline specification reviewed by agent1; execution and wave acceptance are separate",
+  "upstream_commit": "4ab75ab69af354d6a0ab86aefa082d389b187127",
+  "architecture": {
+    "variant": "STGCN(Cheb)",
+    "blocks_argument": [[1, 32, 64], [64, 32, 128]],
+    "actual_block_layer_output_channels": [[32, 32, 64], [32, 32, 128]],
+    "ks": 3,
+    "kt": 3,
+    "training_keep_probability": 1.0
+  },
+  "cli": {
+    "n_route": 228, "n_his": 12, "n_pred": 9,
+    "batch_size": 50, "epoch": 50, "save": 10,
+    "ks": 3, "kt": 3, "lr": 0.001,
+    "opt": "RMSProp", "graph": "default", "inf_mode": "merge"
+  },
+  "data": {
+    "file": "dataset/PeMSD7_V_228.csv",
+    "days_train_val_test": [34, 5, 5],
+    "day_slot": 288, "frame_minutes": 5, "window_length": 21,
+    "window_counts_derived": [9112, 1340, 1340],
+    "normalization": "one scalar mean/std over overlapping train windows, all frames/nodes/channels, np.std ddof=0",
+    "missing_value_handling_in_loader": "none"
+  },
+  "graph": {
+    "file": "dataset/PeMSD7_W_228.csv",
+    "default_input_semantics": "distance-like matrix; physical units require data provenance audit",
+    "input_divisor": 10000.0, "sigma2_after_scaling": 0.1,
+    "epsilon": 0.5, "diagonal_mask": true,
+    "supports_shape": [228, 684], "supports_model_dtype": "float32"
+  },
+  "training": {
+    "target_offset_zero_based": 12, "optimizer": "tf.train.RMSPropOptimizer default options except lr",
+    "loss": "0.5 * sum squared normalized one-step errors; no weight_decay terms added",
+    "lr_decay_factor": 0.7, "lr_decay_steps_derived": 915,
+    "batches_per_epoch_derived": 183, "last_batch_size_derived": 12,
+    "training_seed": null,
+    "seed_status": "not specified upstream; agent2/coordinator must record chosen seed and installation mechanism"
+  },
+  "evaluation": {
+    "mode": "recursive one-step prediction, nine calls",
+    "horizons_steps": [3, 6, 9], "horizons_minutes": [15, 30, 45],
+    "array_metric_order": ["MAPE_fraction", "MAE", "RMSE"],
+    "mape": "mean(abs(prediction-truth)/(truth+1e-5)); no mask; percent=100*fraction",
+    "checkpoint_original_behavior": "latest saved checkpoint, not best validation checkpoint",
+    "comparison_checkpoint_rule_status": "coordinator decision required before controlled comparison"
+  }
+}

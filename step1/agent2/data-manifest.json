@@ -1,0 +1,25 @@
+{
+  "upstream_commit": "4ab75ab69af354d6a0ab86aefa082d389b187127",
+  "files": [
+    {
+      "path": "upstream/STGCN_IJCAI-18/dataset/PeMSD7_Full.zip",
+      "bytes": 29211203,
+      "sha256": "79e03f4b3054ceb19b6c6488b78b2bc8884e4bfaabd9d7266ad5933332fb1580"
+    },
+    {
+      "path": "upstream/STGCN_IJCAI-18/dataset/PeMSD7_M_Station_Info_228.csv",
+      "bytes": 9347,
+      "sha256": "fae2a731ead24e5c4799141d5749a183147b10593f26b339ce959e44c71782be"
+    },
+    {
+      "path": "data/PeMSD7-M/PeMSD7_V_228.csv",
+      "bytes": 72230400,
+      "sha256": "9731c9874a05b5ca88f482062760efb0cbf38816721969a072907fe381d6adb7"
+    },
+    {
+      "path": "data/PeMSD7-M/PeMSD7_W_228.csv",
+      "bytes": 1299600,
+      "sha256": "c558c602b7937fb3ecb3835938fe8f61a34efa4c51e0ae3f61ed93ecc680060e"
+    }
+  ]
+}
